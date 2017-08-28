@@ -7,7 +7,7 @@
 :** Node Version Manager (NVM)<br />
 :*** REF - https://github.com/creationix/nvm
 <br />
-:* Install React(Step by Step)
+:* Install React (Step by Step)
 :** Install a C++ Compiler
 :*** update package 
 :**** <code>apt-get update</code>
@@ -24,6 +24,9 @@
 :* Install NodeJs
 :**node install
 :***<code>nvm install v8.4.0` (this current node version https://nodejs.org)</code>
-
-
-TIP : When you re-cloning project from github please use npm install before npm start
+<br />
+:* Run react
+:** <code>cd {project}</code>
+:** <code>npm start</code> 
+<br />
+TIP : When you re-cloning project from github please use command <code>npm install</code> before <code>npm start</code>
