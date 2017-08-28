@@ -11,7 +11,7 @@ Requirement
 Install React(Step by Step)
  * Install a C++ Compiler
    - update package 
-    `apt-get update`
+    <apt-get update>
    - install build-essential 
     `apt-get install build-essential libssl-dev`
 
