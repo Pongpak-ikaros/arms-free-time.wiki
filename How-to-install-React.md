@@ -10,10 +10,10 @@ Requirement
 
 Install React(Step by Step)
 1. Install a C++ Compiler 
-  1.1 update package 
-     `apt-get update`
-  1.2 install build-essential 
-     `apt-get install build-essential libssl-dev`
+  - update package 
+    `apt-get update`
+  - install build-essential 
+    `apt-get install build-essential libssl-dev`
 2.Install Node Version Manager (v0.33.2) 
   2.1 install nvm 
       `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash`
