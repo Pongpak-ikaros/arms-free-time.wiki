@@ -9,7 +9,7 @@ Requirement
    - https://github.com/creationix/nvm
 
 Install React(Step by Step)
-1.Install a C++ Compiler
+1. Install a C++ Compiler
   1.1 update package 
      `apt-get update`
   1.2 install build-essential 
